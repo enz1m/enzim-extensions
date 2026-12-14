@@ -31,3 +31,11 @@ and folder. A tag alone does not publish an extension.
 The kit mirrors the enzim store format 1 toolbar profile. These packages
 are unsigned build outputs. Only the signed catalogue authorizes installation
 from the store.
+
+## First-party releases
+
+Bump the manifest version, update the changelog and run the kit checks above.
+Sign an annotated `<id>-v<version>` tag on the reviewed commit with the enzim
+SSH signing key and push it. A VPS operator can submit all new tags with
+`extensions submit newer`. Review the receipts separately, then approve and
+publish them using the [store operator runbook](https://github.com/enz1m/enzim-extension-store/blob/extension-store/docs/catalogue.md#first-party-releases-over-ssh).
