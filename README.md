@@ -24,7 +24,7 @@ stored ZIP. Browser performs its own validation at install time.
 
 Increment the version in the manifest and describe the changes in that
 tool’s changelog. Tag the reviewed commit with `<id>-v<version>`.
-Run `python3 kit/build.py pack --tag archive-lens-v1.2` to reproduce a
+Run `python3 kit/build.py pack --tag archive-lens-v1.3` to reproduce a
 single tag from its checkout. For store review select the matching tag
 and folder. A tag alone does not publish an extension.
 
