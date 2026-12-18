@@ -2,7 +2,7 @@
 
 Each directory in [extensions](extensions) is one optional format 1 toolbar tool.
 The Browser supplies the implementation. A manifest selects an action, its
-sites and its appearance. No tool starts enabled or ships with the Browser.
+sites and its appearance. No tool ships with the Browser; a tool is on once you add it.
 
 ## Developer kit
 
